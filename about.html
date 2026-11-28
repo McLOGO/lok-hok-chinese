@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="樂學中文：小學繁體中文學習園地，提供生字描紅、粵語讀音與閱讀理解。">
+  <title>使用說明｜樂學中文</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">文</span>
+        <span class="logo-text">樂學中文<span class="logo-sub">小學中文園地</span></span>
+      </a>
+      <nav class="site-nav" aria-label="主要">
+        <a href="index.html">首頁</a>
+        <a href="practice.html">生字描紅</a>
+        <a href="reading.html">閱讀理解</a>
+        <a href="about.html" aria-current="page">使用說明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article class="about">
+      <h1>使用說明</h1>
+      <p>「樂學中文」是一個給小學學生和家長用的繁體中文學習網站，特別照顧澳門、香港的粵語學習環境。</p>
+
+      <h2>生字描紅</h2>
+      <ul>
+        <li>揀年級後，左面會列出該年級的常用字。撳一個字，右邊田字格就可以練習。</li>
+        <li>「睇筆順」會示範正確寫法；「描一次」可以跟着淡色字形一筆一筆描紅。寫錯會提示，也可以撳「提示一筆」。</li>
+        <li>每個有淺釋的字，都會說明意思、詞語、例句，並附粵拼。撳喇叭即可朗讀。</li>
+        <li>搜尋框可直接輸入要練習的漢字，包括還未寫淺釋、但有筆順資料的字。</li>
+      </ul>
+
+      <h2>閱讀理解</h2>
+      <ul>
+        <li>揀年級後，網站會自動抽出一篇適合該年級的原創短文，並附選擇題和短答題。</li>
+        <li>撳「再搵一篇」可換另一篇，每級都有多篇文章，不會空白。</li>
+        <li>文章裏的漢字都可以點擊：聽粵語、看粵拼和淺釋。也可以「朗讀全文」。</li>
+        <li>所有篇章均為本站原創書面語短文，方便課堂或家中練習，沒有版權問題。</li>
+      </ul>
+
+      <h2>粵語讀音（重要說明）</h2>
+      <p>本站使用瀏覽器內建的語音合成（Web Speech API），並優先選用 <strong>zh-HK／粵語／香港</strong> 語音。粵拼（Jyutping）一律顯示在畫面上，即使沒有語音，仍然可以跟讀。</p>
+      <ul>
+        <li>在不少 Windows 或 Android 的 Chrome 瀏覽器，以及部分 macOS 系統，只要裝置已安裝「中文（香港）」或粵語語音，就能直接讀出粵語。</li>
+        <li>若裝置沒有粵語語音，網站會改用其他中文語音（例如國語），並清楚提示你：「未找到粵語語音」。這時請以粵拼為準，讀音可能不是粵語。</li>
+        <li>Linux 或某些精簡版 Chromium 可能完全沒有中文語音，此時仍可看粵拼和淺釋，描紅功能不受影響。</li>
+        <li>家長可在系統設定中新增「中文（香港）」語音，例如 Windows：設定 → 時間與語言 → 語音；macOS：系統設定 → 輔助使用 → 朗讀內容／語音。加完後重新整理本頁即可。</li>
+      </ul>
+
+      <h2>字表與資料來源</h2>
+      <ul>
+        <li><strong>年級分類：</strong>主要依據 Unicode Unihan 資料庫的 <em>kGradeLevel</em> 欄位（該欄位與《香港小學學習字詞表》相關），由小一至小六約 2,632 字。教育局正式字表其實只分為兩個學習階段（小一至小三、小四至小六），並沒有官方「逐級必學」清單，各校教材順序亦可能不同。本站分級只供溫習參考。</li>
+        <li><strong>補充字：</strong>少數極常用字（如「書」「戲」）未見於上述年級欄位，本站另以補充字收入，並加上標記。</li>
+        <li><strong>淺釋與例句：</strong>由本站為常用字另行撰寫，盡量用小學生讀得懂的書面語，並非照錄官方辭典條目。</li>
+        <li><strong>粵拼：</strong>主要使用開源工具 to-jyutping，並參考 Unihan kCantonese。個別字有多音，頁面會盡量列出常見讀法。</li>
+        <li><strong>筆順動畫：</strong>Hanzi Writer，字形數據來自 Make Me a Hanzi，源於文鼎（Arphic）公開字型，授權為 Arphic Public License。少數異體或罕用字形可能沒有筆順數據，屆時仍可看讀音和解釋。</li>
+      </ul>
+      <p>實際默書和課程範圍，請以學校教材和老師要求為準。</p>
+
+      <h2>無障礙與使用建議</h2>
+      <p>描紅頁可用鍵盤操作：左右方向鍵換字，空格鍵聽讀音。建議在平板電腦或電腦上使用，描紅時用手指或滑鼠慢慢寫。本站以靜態網頁製作，核心資料已放在本機，不依賴即時外站也可以練習生字和做閱讀題。</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>樂學中文　供澳門、香港及其他繁體中文地區的小學生及家長使用。</p>
+      <p>筆順資料來自 Hanzi Writer / Make Me a Hanzi（Arphic Public License）。年級分類主要依據 Unicode Unihan <em>kGradeLevel</em>。詳見<a href="about.html">使用說明</a>。</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+</body>
+</html>

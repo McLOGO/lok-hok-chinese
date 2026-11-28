@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="樂學中文：小學繁體中文學習園地，提供生字描紅、粵語讀音與閱讀理解。">
+  <title>生字描紅｜樂學中文</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/hanzi-writer.min.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">文</span>
+        <span class="logo-text">樂學中文<span class="logo-sub">小學中文園地</span></span>
+      </a>
+      <nav class="site-nav" aria-label="主要">
+        <a href="index.html">首頁</a>
+        <a href="practice.html" aria-current="page">生字描紅</a>
+        <a href="reading.html">閱讀理解</a>
+        <a href="about.html">使用說明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="page-head">
+      <div>
+        <h1>生字描紅</h1>
+        <p class="lede" style="margin-bottom:0">先睇筆順，再跟着紅字描寫。可用耳仔聽粵語讀音。</p>
+      </div>
+      <div class="toolbar">
+        <form class="search-box" id="search-form" role="search">
+          <label class="visually-hidden" for="char-search" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">搜尋生字</label>
+          <input id="char-search" name="q" maxlength="8" placeholder="輸入要練習的字，例如「學」" autocomplete="off">
+          <button class="btn" type="submit">練習</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="grade-grid" id="grade-grid" role="group" aria-label="年級" style="margin-bottom:18px"></div>
+
+    <div class="practice-layout">
+      <aside class="panel">
+        <h2 id="list-title">小一生字</h2>
+        <p class="char-meta" id="list-meta"></p>
+        <div class="char-grid" id="char-grid" role="listbox" aria-labelledby="list-title"></div>
+      </aside>
+      <section class="panel" aria-labelledby="current-char-label">
+        <div class="practice-main">
+          <div class="writer-wrap">
+            <div class="tianzige" id="tianzige" aria-label="描紅田字格">
+              <div id="hanzi-target"></div>
+            </div>
+            <div class="feedback info" id="feedback" aria-live="polite">揀一個字，或者先睇筆順再描紅。</div>
+            <div class="controls">
+              <button class="btn btn-teal" type="button" id="btn-speak">聽粵語</button>
+              <button class="btn btn-ghost" type="button" id="btn-animate">睇筆順</button>
+              <button class="btn" type="button" id="btn-quiz">描一次</button>
+              <button class="btn btn-ghost" type="button" id="btn-hint">提示一筆</button>
+              <button class="btn btn-ghost" type="button" id="btn-retry">再嚟一次</button>
+            </div>
+            <div class="controls">
+              <button class="btn btn-ghost" type="button" id="btn-prev">上一個</button>
+              <button class="btn btn-sky" type="button" id="btn-next">下一個</button>
+            </div>
+          </div>
+          <div class="char-info">
+            <p id="current-char-label" class="display-char" lang="zh-Hant">　</p>
+            <div>
+              <span class="jyutping" id="jyutping"></span>
+              <button class="speak-inline" type="button" id="btn-speak-2" title="聽粵語" aria-label="聽粵語">♪</button>
+            </div>
+            <div class="alts" id="alts"></div>
+            <div id="tts-banner"></div>
+            <p class="meaning" id="meaning"></p>
+            <div class="example" id="example" hidden>
+              <div><span class="word" id="ex-word"></span>
+                <button class="speak-inline" type="button" id="btn-speak-word" title="聽詞語" aria-label="聽詞語">♪</button>
+              </div>
+              <div class="jyutping" id="ex-word-jp" style="font-size:0.95rem"></div>
+              <p id="ex-sent" style="margin:8px 0 4px"></p>
+              <button class="btn btn-ghost" type="button" id="btn-speak-sent" style="padding:8px 14px">聽例句</button>
+            </div>
+            <p class="char-meta" id="char-source"></p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <p class="char-meta" style="margin-top:16px">鍵盤：左右方向鍵換字，<span class="kbd">空格</span> 聽粵語，<span class="kbd">D</span> 睇筆順，<span class="kbd">T</span> 開始描紅。</p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>樂學中文　供澳門、香港及其他繁體中文地區的小學生及家長使用。</p>
+      <p>筆順資料來自 Hanzi Writer / Make Me a Hanzi（Arphic Public License）。年級分類主要依據 Unicode Unihan <em>kGradeLevel</em>。詳見<a href="about.html">使用說明</a>。</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/practice.js"></script>
+</body>
+</html>

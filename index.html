@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="樂學中文：小學繁體中文學習園地，提供生字描紅、粵語讀音與閱讀理解。">
+  <title>樂學中文｜小學中文園地</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">文</span>
+        <span class="logo-text">樂學中文<span class="logo-sub">小學中文園地</span></span>
+      </a>
+      <nav class="site-nav" aria-label="主要">
+        <a href="index.html" aria-current="page">首頁</a>
+        <a href="practice.html">生字描紅</a>
+        <a href="reading.html">閱讀理解</a>
+        <a href="about.html">使用說明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <h1>今日想學啲咩？</h1>
+      <p class="lede">專為澳門、香港小學而設的繁體中文園地。可以描紅練習筆順、點字聽粵語，又可以按年級自動搵文章做閱讀理解。</p>
+    </section>
+
+    <section class="grade-picker" aria-labelledby="grade-title">
+      <h2 id="grade-title">先揀年級</h2>
+      <div class="grade-grid" id="grade-grid" role="group" aria-label="年級"></div>
+    </section>
+
+    <section class="mode-grid" aria-label="學習項目">
+      <a class="mode-card" href="practice.html" id="go-practice">
+        <span class="mode-kicker">寫字練習</span>
+        <h2>生字描紅</h2>
+        <p>睇筆順、跟着格子描紅，寫錯會即時提示。每個字都有粵拼、淺釋同例句，撳一下就可以用粵語讀出嚟。</p>
+        <span class="btn">開始描紅</span>
+      </a>
+      <a class="mode-card teal" href="reading.html" id="go-reading">
+        <span class="mode-kicker">讀讀理解</span>
+        <h2>閱讀理解</h2>
+        <p>揀好年級之後，網站會自動搵一篇適合嘅短文。文章裏每個字都可以點擊聽粵語、睇意思，做完題目即時對答案。</p>
+        <span class="btn btn-teal">開始閱讀</span>
+      </a>
+    </section>
+
+    <section class="tips" aria-label="小提示">
+      <article class="tip">
+        <h3>點樣聽粵語？</h3>
+        <p>撳喇叭或點擊生字即可朗讀。最佳效果是使用設有「粵語／香港」語音的瀏覽器；即使沒有語音，頁面上亦會顯示粵拼。</p>
+      </article>
+      <article class="tip">
+        <h3>想練習某個字？</h3>
+        <p>進入「生字描紅」後，可按年級瀏覽，或直接輸入要練習的漢字。</p>
+      </article>
+      <article class="tip">
+        <h3>再搵一篇</h3>
+        <p>每級都有多篇原創短文。做完一套題目，可以撳「再搵一篇」換另一篇。</p>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>樂學中文　供澳門、香港及其他繁體中文地區的小學生及家長使用。</p>
+      <p>筆順資料來自 Hanzi Writer / Make Me a Hanzi（Arphic Public License）。年級分類主要依據 Unicode Unihan <em>kGradeLevel</em>。詳見<a href="about.html">使用說明</a>。</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script>
+    LXC.renderGradePicker(document.getElementById("grade-grid"));
+  </script>
+</body>
+</html>

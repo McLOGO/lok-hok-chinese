@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="樂學中文：小學繁體中文學習園地，提供生字描紅、粵語讀音與閱讀理解。">
+  <title>閱讀理解｜樂學中文</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">文</span>
+        <span class="logo-text">樂學中文<span class="logo-sub">小學中文園地</span></span>
+      </a>
+      <nav class="site-nav" aria-label="主要">
+        <a href="index.html">首頁</a>
+        <a href="practice.html">生字描紅</a>
+        <a href="reading.html" aria-current="page">閱讀理解</a>
+        <a href="about.html">使用說明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="page-head">
+      <div>
+        <h1>閱讀理解</h1>
+        <p class="lede" style="margin-bottom:0">按年級自動配一篇短文。點擊字詞可聽粵語、睇意思。</p>
+      </div>
+      <div class="toolbar">
+        <button class="btn btn-teal" type="button" id="btn-read-all">朗讀全文</button>
+        <button class="btn btn-ghost" type="button" id="btn-stop">停止朗讀</button>
+        <button class="btn" type="button" id="btn-another">再搵一篇</button>
+      </div>
+    </div>
+    <div class="grade-grid" id="grade-grid" role="group" aria-label="年級" style="margin-bottom:18px"></div>
+
+    <article class="panel passage-card" id="passage-card">
+      <h2 class="passage-title" id="passage-title">載入中……</h2>
+      <p class="passage-meta" id="passage-meta"></p>
+      <div class="passage-text" id="passage-text" lang="zh-Hant"></div>
+    </article>
+
+    <section class="questions" id="questions" aria-label="理解題"></section>
+    <div class="controls" style="justify-content:flex-start;margin-top:16px">
+      <button class="btn btn-ok" type="button" id="btn-check">核對答案</button>
+      <button class="btn btn-ghost" type="button" id="btn-reset-q">重做本題</button>
+    </div>
+    <div class="score-bar" id="score-bar" role="status"></div>
+  </main>
+
+  <div class="char-pop" id="char-pop" role="dialog" aria-labelledby="pop-char" hidden>
+    <button class="pop-close" type="button" id="pop-close" aria-label="關閉">×</button>
+    <div class="big" id="pop-char"></div>
+    <div class="jyutping" id="pop-jp"></div>
+    <p id="pop-meaning"></p>
+    <p id="pop-example" class="char-meta"></p>
+    <button class="btn btn-teal" type="button" id="pop-speak">聽粵語</button>
+    <a class="btn btn-ghost" id="pop-practice" href="practice.html" style="margin-left:8px">去描紅</a>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>樂學中文　供澳門、香港及其他繁體中文地區的小學生及家長使用。</p>
+      <p>筆順資料來自 Hanzi Writer / Make Me a Hanzi（Arphic Public License）。年級分類主要依據 Unicode Unihan <em>kGradeLevel</em>。詳見<a href="about.html">使用說明</a>。</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/reading.js"></script>
+</body>
+</html>
